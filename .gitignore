@@ -1,0 +1,16 @@
+# Maven / Scala
+target/
+*.class
+
+# Spark
+*.jar
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
